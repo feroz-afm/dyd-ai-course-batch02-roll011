@@ -1,48 +1,31 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="DYD Basic AI Training, Batch 02, Bogura" width="100%">
+</p>
 
+<h1 align="center">DYD Basic AI Training · Batch 02 · Roll 011</h1>
 
+<p align="center">
+  <b>Complete notes, the 300-hour course module, practical tests and a guide for future trainees</b><br>
+  <sub>যুব উন্নয়ন অধিদপ্তর · কৃত্রিম বুদ্ধিমত্তা (AI) প্রশিক্ষণ · রাজশাহী–রংপুর · বগুড়া</sub>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Course-Completed-16a34a?style=for-the-badge" alt="Completed">
+  <img src="https://img.shields.io/badge/Hours-300-0284c7?style=for-the-badge" alt="300 hours">
+  <img src="https://img.shields.io/badge/Classes-50-0284c7?style=for-the-badge" alt="50 classes">
+  <img src="https://img.shields.io/badge/Notes-54_handouts-ea580c?style=for-the-badge" alt="54 handouts">
+  <img src="https://img.shields.io/badge/District-Bogura-f97316?style=for-the-badge" alt="Bogura">
+</p>
 
-# DYD AI Training Course - Batch 02
+<p align="center">
+  <a href="#-course-at-a-glance">Course</a> ·
+  <a href="#-my-presentation-in-the-bogura-dialect">Presentation</a> ·
+  <a href="#-course-module-50-days">Module</a> ·
+  <a href="#-whats-inside">Contents</a> ·
+  <a href="#-for-batch-03-and-beyond">Next batches</a> ·
+  <a href="#-about-the-project">About</a>
+</p>
 
-Notes, assignments and projects from the AI training course run by the Department of Youth Development (DYD), Ministry of Youth and Sports, Bangladesh, under the project "Skill Development of IT-savvy Youth through Artificial Intelligence Technology".
+---
 
-## Course Information
-
-| Item | Details |
-| --- | --- |
-| Project | Skill Development of IT-savvy Youth through Artificial Intelligence Technology |
-| Organizer | Department of Youth Development, Ministry of Youth and Sports |
-| Training provider | SEO Expat Bangladesh Limited (Package 2: Rajshahi and Rangpur divisions) |
-| Batch | 02 |
-| Duration | 2 months, 50 classes, 300 hours (6 hours per day) |
-| Class period | 1 October - 30 November 2026 |
-| Venue | Youth Development Department office, Bogura |
-| Participant | Md Feroz Ahmed |
-| Roll | 011 |
-| Certificate | Government certificate from the Department of Youth Development |
-
-## Repository Structure
-
-- `notes/` : Daily and weekly class notes
-- `assignments/` : Assignments and solutions
-- `projects/` : Course projects, including the final project
-- `resources/` : Useful links, tools and references
-
-## Progress
-
-- [ ] Week 1-2
-- [ ] Week 3-4
-- [ ] Week 5-6
-- [ ] Week 7-8
-- [ ] Final project
-
-## About Me
-
-I am Feroz, an AI engineer and Resercher, learning and building in AI and data science.
-
-Contact: ferozahmedafm@gmail.com
-
-## Sources
-
-- [Skill Tribune: DYD AI Training Project](https://skilltribune.com/dyd-ai-training-project-free-course/)
-- [BSS News: Nationwide AI training programme launched](https://www.bssnews.net/news/411106/Nationwide-AI-training-programme-launched-to-equip-youths-with-advanced-skills)
+I completed **Batch 02** of the Department of Youth Development's free AI training in **Bogura** (1 October – 30 November 2026). This repository collects **everything from the 50 days**: every class handout, organized day by day, the official course module, the practical tests, my own class presentation, and a practical guide. **Batch 03 is running now and more batches are coming**, so I hope this helps every new trainee. ⭐ Star it if it helps you, and share it with your batchmates!
