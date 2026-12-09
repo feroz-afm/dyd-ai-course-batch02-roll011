@@ -29,3 +29,16 @@
 ---
 
 I completed **Batch 02** of the Department of Youth Development's free AI training in **Bogura** (1 October – 30 November 2026). This repository collects **everything from the 50 days**: every class handout, organized day by day, the official course module, the practical tests, my own class presentation, and a practical guide. **Batch 03 is running now and more batches are coming**, so I hope this helps every new trainee. ⭐ Star it if it helps you, and share it with your batchmates!
+
+## 🎓 Course at a Glance
+
+| | |
+|---|---|
+| **Project** | তথ্যপ্রযুক্তি জ্ঞানসম্পন্ন যুবদের কৃত্রিম বুদ্ধিমত্তা (AI) প্রযুক্তির মাধ্যমে দক্ষতা উন্নয়ন প্রকল্প |
+| **Organizer** | Department of Youth Development (DYD), Ministry of Youth and Sports |
+| **Training provider** | SEO Expate Bangladesh Ltd. JV (Package 2: Rajshahi & Rangpur divisions) |
+| **Batch** | 02 · 1 October – 30 November 2026 |
+| **Duration** | 2 months · 50 classes · 300 hours |
+| **Venue** | Bogura |
+| **Trainee** | Md Feroz Ahmed · Roll **011** |
+| **Certificate** | Government certificate from DYD |
