@@ -133,3 +133,20 @@ Every notes folder has a `README.md` index. Files are named `day-XX-topic.pdf`, 
 - Training is delivered through **4 regional packages**. Rajshahi and Rangpur are Package 2.
 
 Details, batch timeline and sources: **[docs/ABOUT_PROJECT.md](docs/ABOUT_PROJECT.md)**
+
+## 🤝 Contributing
+
+Trainees from **any batch or district** are welcome. Add a missing handout (Day 23 is missing), fix a mistake, or share prompts and project examples. See [CONTRIBUTING.md](CONTRIBUTING.md), or open an issue.
+
+## 👤 About Me
+
+**Md Feroz Ahmed**, AI engineer and researcher, CSE at Pundra University of Science & Technology, Bogura.
+GitHub [@feroz-afm](https://github.com/feroz-afm) · ✉️ ferozahmedafm@gmail.com
+
+## 📄 License & Credits
+
+- My own content (the presentation, the guides and the docs) is released under the [Apache-2.0 License](LICENSE).
+- Class handouts and the course module belong to their trainers, the training provider and the Department of Youth Development. They are shared here **for learning only**.
+- Tool names and logos are trademarks of their owners.
+
+<p align="center"><b>If this repository helped you, please give it a ⭐ and share it with the next batch!</b><br><sub>শেখা ছড়িয়ে দিন, সবার উপকার হোক। 🌱</sub></p>
