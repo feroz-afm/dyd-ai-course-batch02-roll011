@@ -429,3 +429,139 @@ Official hours: **114**. The module lists **4 core tools** for this phase: **Can
 | 🎯 **Outcome** | Employee Onboarding Documents ও HR Communication তৈরি করতে পারবে। |
 | ✅ **Do this** | Prepare an onboarding checklist; sit the practical test |
 | 📄 **Notes** | [Performance, learning, HR analytics](../notes/02-ai-for-work/day-38-ai-for-hr-performance.pdf) |
+
+## Part 3: Freelancing & Marketplaces (Day 39-50)
+
+Taking the skills to market: personal branding, client management, then **Fiverr**, **Freelancer.com** and **Upwork** in depth.
+
+### Day 39 · Freelancing
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Social media for freelancing · Freelance platforms (Upwork, Fiverr, etc.) · Marketing yourself as a freelancer · Creating a freelance website |
+| 🕑 **2:00–3:00** | Finding and using online communities · Portfolio development and personal finance |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Claude`, `Perplexity`, `Canva AI` |
+| 🎯 **Outcome** | AI ব্যবহার করে Freelancing-এর জন্য প্রয়োজনীয় Skill নির্বাচন ও Market Research করতে পারবে। |
+| ✅ **Do this** | Pick one service you can sell and research 10 competitors |
+| 📄 **Notes** | [Social media, platforms, branding](../notes/03-freelancing/day-39-freelancing-personal-branding.pdf) |
+
+### Day 40 · Freelancing
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Handling difficult clients · Project management tools for freelancers · Work-life balance strategies · Building a client referral system |
+| 🕑 **2:00–3:00** | Staying motivated as a freelancer · Continuous learning and skill development |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Claude`, `Perplexity`, `Canva AI` |
+| 🎯 **Outcome** | Client Requirement Analysis করে Effective Response দিতে পারবে। |
+| ✅ **Do this** | Reply professionally to an angry sample client message |
+| 📄 **Notes** | [Difficult clients, PM tools, referrals](../notes/03-freelancing/day-40-client-management.pdf) |
+
+### Day 41 · Fiverr Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Introduction to Fiverr · Creating a Fiverr account · Understanding Fiverr gigs · Market research techniques |
+| 🕑 **2:00–3:00** | Crafting gig titles that sell · Gig descriptions and keyword optimization |
+| 🧰 **Tools** | `Fiverr Seller Dashboard`, `Gig creation tools`, `Keyword research`, `Fiverr Analytics` |
+| 🎯 **Outcome** | Fiverr Marketplace-এর কার্যক্রম, Seller Level ও Ranking System বুঝতে পারবে। |
+| ✅ **Do this** | Draft one complete gig: title, tags and description |
+| 📄 **Notes** | [Fiverr basics, gigs, keywords](../notes/03-freelancing/day-41-fiverr-marketplace.pdf) |
+
+### Day 42 · Fiverr Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Pricing your services competitively · Designing attractive gig images · Creating engaging gig videos · Understanding Fiverr packages |
+| 🕑 **2:00–3:00** | Effective client communication · Managing client expectations |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Canva`, `Grammarly` |
+| 🎯 **Outcome** | Buyer Requirement বিশ্লেষণ করে Effective Offer তৈরি করতে পারবে। |
+| ✅ **Do this** | Make Basic/Standard/Premium packages and a gig image |
+| 📄 **Notes** | [Pricing, packages, gig images and videos](../notes/03-freelancing/day-42-fiverr-pricing-packages.pdf) |
+
+### Day 43 · Freelancer.com Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Building a professional portfolio · Submitting job proposals · Using the platform algorithm to your advantage · Client reviews and handling revisions |
+| 🕑 **2:00–3:00** | Expanding your service offerings · Navigating difficult client situations |
+| 🧰 **Tools** | `Proposal writing`, `Gemini market research`, `Canva AI portfolio design` |
+| 🎯 **Outcome** | Freelancer.com Marketplace-এর কার্যক্রম, Project System ও Bidding Process বুঝতে পারবে। |
+| ✅ **Do this** | Build a 3-item portfolio and write one bid |
+| 📄 **Notes** | [Portfolio, proposals, reviews](../notes/03-freelancing/day-43-portfolio-proposals.pdf) |
+
+### Day 44 · Freelancer.com Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Freelancer communities · Staying updated on platform policies · Networking with fellow freelancers · Strategies for increasing orders |
+| 🕑 **2:00–3:00** | Maximizing client retention · Advanced marketing and scaling your business |
+| 🧰 **Tools** | `Project & client management`, `Task management`, `Google Sheets (bid & project tracking)` |
+| 🎯 **Outcome** | AI ব্যবহার করে Customized Bid Proposal ও Cover Letter লিখতে পারবে। |
+| ✅ **Do this** | Set up a Google Sheet to track bids and replies |
+| 📄 **Notes** | [Communities, policies, retention](../notes/03-freelancing/day-44-communities-growth.pdf) |
+
+### Day 45 · Freelancer.com Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Managing multiple orders · Avoiding common freelancing pitfalls · Setting long-term goals · Using testimonials for growth |
+| 🕑 **2:00–3:00** | Tips and tricks on Freelancer.com |
+| 🧰 **Tools** | `Project & client management`, `Task management`, `Google Sheets (bid & project tracking)` |
+| 🎯 **Outcome** | Competitive Bid Strategy ও Pricing Strategy তৈরি করতে পারবে। |
+| ✅ **Do this** | Write your 6-month freelancing goal plan |
+| 📄 **Notes** | [Multiple orders, pitfalls, goals](../notes/03-freelancing/day-45-order-management.pdf) |
+
+### Day 46 · Upwork Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Introduction to Upwork · Creating an Upwork account · Understanding Upwork profiles · Writing a standout profile summary |
+| 🕑 **2:00–3:00** | Navigating Upwork job categories · Writing effective proposals |
+| 🧰 **Tools** | `Profile optimization`, `Job search & filters`, `Connects management` |
+| 🎯 **Outcome** | Client Job Post বিশ্লেষণ করে Winning Proposal তৈরি করতে পারবে। |
+| ✅ **Do this** | Write your Upwork title and overview; analyze 3 job posts |
+| 📄 **Notes** | [Upwork profile, job search, connects](../notes/03-freelancing/day-46-upwork-marketplace.pdf) |
+
+### Day 47 · Upwork Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Keyword optimization for your profile · Setting competitive rates · Creating a portfolio that sells · Upwork skills tests |
+| 🕑 **2:00–3:00** | Client communication best practices · Time management for freelancers |
+| 🧰 **Tools** | `Proposal writing`, `Job analysis & market research`, `Portfolio & profile design` |
+| 🎯 **Outcome** | Upwork Contract, Milestone ও Project Management বুঝতে পারবে। |
+| ✅ **Do this** | Add 2 portfolio projects and set your hourly rate |
+| 📄 **Notes** | [Keywords, rates, portfolio, skills tests](../notes/03-freelancing/day-47-upwork-profile-pricing.pdf) |
+
+### Day 48 · Upwork Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Promoting your services externally · Upwork's search algorithm · Responding to client feedback · Handling revisions and requests |
+| 🕑 **2:00–3:00** | Networking with other freelancers · Upwork's dispute process |
+| 🧰 **Tools** | `Profile optimization`, `Job search & filters`, `Connects management`, `Proposal system` |
+| 🎯 **Outcome** | Competitive Pricing ও Hourly/Fixed Price Strategy তৈরি করতে পারবে। |
+| ✅ **Do this** | Compare hourly vs fixed price for one sample job |
+| 📄 **Notes** | [Promotion, search, feedback, disputes](../notes/03-freelancing/day-48-upwork-promotion-feedback.pdf) |
+
+### Day 49 · Upwork Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Tracking work hours and productivity · Creating a personal brand on Upwork · Staying updated on Upwork policies · Getting more job invitations |
+| 🕑 **2:00–3:00** | Handling difficult clients · Upwork Plus and Pro options |
+| 🧰 **Tools** | `Task management`, `Project & bid tracking`, `Client research & networking` |
+| 🎯 **Outcome** | Contract, Milestone ও Project Management বুঝতে পারবে। |
+| ✅ **Do this** | Plan milestones for a sample fixed-price project |
+| 📄 **Notes** | [Work tracking, brand, invitations](../notes/03-freelancing/day-49-upwork-branding.pdf) |
+
+### Day 50 · Upwork Marketplace
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Tips and tricks on Upwork · Advanced proposal strategies · Payment methods · Soft skills for freelancing |
+| 🕑 **2:00–3:00** | Managing multiple clients · Final Q&A and class wrap-up |
+| 🧰 **Tools** | `Task management`, `Project & bid tracking`, `Client research & networking` |
+| 🎯 **Outcome** | Competitive Pricing ও Hourly/Fixed Price Strategy তৈরি করতে পারবে। |
+| ✅ **Do this** | Finish your profile checklist and keep learning after the course |
+| 📄 **Notes** | [Advanced proposals, payments, soft skills](../notes/03-freelancing/day-50-upwork-advanced-strategy.pdf) |
