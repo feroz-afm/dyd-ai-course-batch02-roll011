@@ -88,3 +88,24 @@ The official module ([scan](course-module/ai-course-module-300-hours.pdf)) is tr
 - Write winning gigs, bids and proposals for Fiverr, Freelancer.com and Upwork (Day 41–50)
 
 </details>
+
+## 📂 What's Inside
+
+```
+dyd-ai-course-batch02-roll011/
+├── course-module/      # Official 300-hour module (scanned PDF)
+├── presentation/       # My AI intro deck in the Bogura dialect
+├── notes/
+│   ├── 01-ai-essentials/   # Day 01–19 · 20 handouts
+│   ├── 02-ai-for-work/     # Day 20–38 · 22 handouts
+│   └── 03-freelancing/     # Day 39–50 · 12 handouts
+├── assessments/        # Practical tests (Canva/Pixlr/Flow/ElevenLabs, AI for HR)
+├── resources/          # Research paper structure + practice datasets
+├── tools/              # The 11 official tools and the others used in class
+├── assignments/        # Practice tasks (see ✅ in the module guide)
+├── projects/           # Course project ideas and outputs
+├── docs/               # Module guide · Batch guide · Project research
+└── assets/             # Banner and slide previews
+```
+
+Every notes folder has a `README.md` index. Files are named `day-XX-topic.pdf`, so they sort in class order.
