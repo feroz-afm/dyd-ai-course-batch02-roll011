@@ -124,3 +124,12 @@ Every notes folder has a `README.md` index. Files are named `day-XX-topic.pdf`, 
 **আমার পরামর্শ:** ক্লাস শুরুর আগেই সব টুলে অ্যাকাউন্ট খুলে রাখুন, প্রতিদিন অন্তত একটা আসল কাজ AI দিয়ে করুন, আর শেষের ফ্রিল্যান্সিং সপ্তাহের জন্য Canva/Pixlr/InVideo/ElevenLabs দিয়ে নিজের পোর্টফোলিও বানান।
 
 👉 Full guide in Bangla (preparation, checklist, practical test tips, what to do after): **[docs/BATCH_GUIDE.md](docs/BATCH_GUIDE.md)**
+
+## 🏢 About the Project
+
+- The nationwide programme was **launched in Bogura** on 2 August 2026 (Mom Inn auditorium).
+- It covers **64 districts**, with **25 trainees per batch** and **448 batches** in total.
+- The two-year project targets **11,200 youth**: 9,600 in Basic AI and 1,600 in Advanced AI.
+- Training is delivered through **4 regional packages**. Rajshahi and Rangpur are Package 2.
+
+Details, batch timeline and sources: **[docs/ABOUT_PROJECT.md](docs/ABOUT_PROJECT.md)**
