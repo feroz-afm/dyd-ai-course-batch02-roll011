@@ -109,3 +109,18 @@ dyd-ai-course-batch02-roll011/
 ```
 
 Every notes folder has a `README.md` index. Files are named `day-XX-topic.pdf`, so they sort in class order.
+
+## 🧭 For Batch 03 and Beyond
+
+**Batch 03 runs 1 December 2026 – 31 January 2027**, and more rounds will follow. If you are joining or planning to apply:
+
+| | |
+|---|---|
+| 👤 **Eligibility** | Age 18–35 · HSC or equivalent · basic computer knowledge |
+| 💰 **Cost** | Free · daily meals · Tk 200/day travel allowance (non-residential) |
+| 📝 **Selection** | Online application → written test → viva → final list (by SMS) |
+| 🔗 **Apply** | <https://www.dydaiproject.com/apply> (during admission windows) |
+
+**আমার পরামর্শ:** ক্লাস শুরুর আগেই সব টুলে অ্যাকাউন্ট খুলে রাখুন, প্রতিদিন অন্তত একটা আসল কাজ AI দিয়ে করুন, আর শেষের ফ্রিল্যান্সিং সপ্তাহের জন্য Canva/Pixlr/InVideo/ElevenLabs দিয়ে নিজের পোর্টফোলিও বানান।
+
+👉 Full guide in Bangla (preparation, checklist, practical test tips, what to do after): **[docs/BATCH_GUIDE.md](docs/BATCH_GUIDE.md)**
