@@ -42,3 +42,16 @@ I completed **Batch 02** of the Department of Youth Development's free AI traini
 | **Venue** | Bogura |
 | **Trainee** | Md Feroz Ahmed · Roll **011** |
 | **Certificate** | Government certificate from DYD |
+
+## 🎤 My Presentation in the Bogura Dialect
+
+<p align="center"><a href="presentation/"><img src="assets/presentation-preview.png" alt="Presentation slides" width="90%"></a></p>
+
+**এআই (AI) শেখার নতুন যাত্রা শুরু!** is a 16-slide AI introduction I made for our 25-member class, written entirely in **বগুড়ার আঞ্চলিক ভাষা**. It covers what AI is, its history (Turing Test → Deep Blue → ChatGPT), the 5 building blocks, AI in daily life, human vs AI, and prompt engineering, explained with a Bogura example everyone understands:
+
+> ❌ *"দই লিয়ে আয়।"*
+> ✅ *"সাতমাথা থাকি আকবরিয়া'র ২ কেজি মিষ্টি দই জলদি লিয়ে আয়।"*
+>
+> **নির্দেশ যত পরিষ্কার, কাম তত নিখুঁত।**
+
+📄 [Open the slides (PDF)](presentation/ai-shekhar-notun-jatra-bogura-dialect.pdf) · 📝 [Slide-by-slide notes](presentation/README.md)
