@@ -149,4 +149,4 @@ GitHub [@feroz-afm](https://github.com/feroz-afm) · ✉️ ferozahmedafm@gmail.
 - Class handouts and the course module belong to their trainers, the training provider and the Department of Youth Development. They are shared here **for learning only**.
 - Tool names and logos are trademarks of their owners.
 
-<p align="center"><b>If this repository helped you, please give it a ⭐ and share it with the next batch!</b><br><sub>শেখা ছড়িয়ে দিন </sub></p>
+<p align="center"><b>If this repository helped you, please give it a ⭐ and share it with the next batch!</b><br><sub> </sub></p>
