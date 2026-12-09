@@ -263,7 +263,7 @@ Official hours: **114**. The module lists **4 core tools** for this phase: **Can
 | 🧰 **Tools** | `Canva Magic Design`, `Canva Magic Media`, `Canva AI Image Generator`, `Canva AI Video Generator` |
 | 🎯 **Outcome** | AI-এর মাধ্যমে Social Media Post, Banner, Flyer ও Advertisement Design তৈরি করতে পারবে। |
 | ✅ **Do this** | Make an animated banner and a 10-second promo video in Canva |
-| 📄 **Notes** | _No handout uploaded for this day yet. PRs welcome!_ |
+| 📄 **Notes** | [Animations, video ads, email banners, pitch decks, multi-size ads](../notes/02-ai-for-work/day-23-advanced-canva.pdf) |
 
 ### Day 24 · AI for Marketing & Content Creation (Pixlr)
 
