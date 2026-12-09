@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Course-Completed-16a34a?style=for-the-badge" alt="Completed">
   <img src="https://img.shields.io/badge/Hours-300-0284c7?style=for-the-badge" alt="300 hours">
   <img src="https://img.shields.io/badge/Classes-50-0284c7?style=for-the-badge" alt="50 classes">
-  <img src="https://img.shields.io/badge/Notes-54_handouts-ea580c?style=for-the-badge" alt="54 handouts">
+  <img src="https://img.shields.io/badge/Notes-55_handouts-ea580c?style=for-the-badge" alt="55 handouts">
   <img src="https://img.shields.io/badge/District-Bogura-f97316?style=for-the-badge" alt="Bogura">
 </p>
 
@@ -97,7 +97,7 @@ dyd-ai-course-batch02-roll011/
 ├── presentation/       # My AI intro deck in the Bogura dialect
 ├── notes/
 │   ├── 01-ai-essentials/   # Day 01–19 · 20 handouts
-│   ├── 02-ai-for-work/     # Day 20–38 · 22 handouts
+│   ├── 02-ai-for-work/     # Day 20–38 · 23 handouts
 │   └── 03-freelancing/     # Day 39–50 · 12 handouts
 ├── assessments/        # Practical tests (Canva/Pixlr/Flow/ElevenLabs, AI for HR)
 ├── resources/          # Research paper structure + practice datasets
@@ -136,7 +136,7 @@ Details, batch timeline and sources: **[docs/ABOUT_PROJECT.md](docs/ABOUT_PROJEC
 
 ## 🤝 Contributing
 
-Trainees from **any batch or district** are welcome. Add a missing handout (Day 23 is missing), fix a mistake, or share prompts and project examples. See [CONTRIBUTING.md](CONTRIBUTING.md), or open an issue.
+Trainees from **any batch or district** are welcome. Add a handout, fix a mistake, or share prompts and project examples. See [CONTRIBUTING.md](CONTRIBUTING.md), or open an issue.
 
 ## 👤 About Me
 

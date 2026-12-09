@@ -4,7 +4,7 @@ Trainees from any batch or district are welcome to improve this repository. 🙌
 
 ## Good contributions
 
-- A missing handout (for example **Day 23**: advanced Canva)
+- A missing handout or a better version of an existing one
 - Corrections to the day-by-day guide in `docs/COURSE_MODULE.md`
 - Useful prompts, practice answers or project examples
 - Updates for new batches (dates, rules) **with an official source link**
