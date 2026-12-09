@@ -55,3 +55,36 @@ I completed **Batch 02** of the Department of Youth Development's free AI traini
 > **নির্দেশ যত পরিষ্কার, কাম তত নিখুঁত।**
 
 📄 [Open the slides (PDF)](presentation/ai-shekhar-notun-jatra-bogura-dialect.pdf) · 📝 [Slide-by-slide notes](presentation/README.md)
+
+## 📅 Course Module (50 Days)
+
+The official module ([scan](course-module/ai-course-module-300-hours.pdf)) is transcribed into a **day-by-day guide** with topics, tools, the learning outcome, a **✅ Do this** practice task and links to the notes: **[docs/COURSE_MODULE.md](docs/COURSE_MODULE.md)**
+
+| Phase | Days | Focus | Key tools | Notes |
+|---|:-:|---|---|:-:|
+| **1 · AI Essentials for Everyone** (114 h) | 1–19 | AI basics, daily life, office productivity, smart communication, decision making, ethics | ChatGPT, Gemini, Claude, Copilot, Perplexity, DeepSeek, Grammarly, QuillBot, Jasper | [📂](notes/01-ai-essentials/) |
+| **2 · Basic AI for Work & Employment** (114 h) | 20–38 | Marketing and content, image, video and audio, customer service, data research, automation, HR | **Canva, Pixlr, InVideo, ElevenLabs**, Google Flow, NotebookLM, Zapier, n8n | [📂](notes/02-ai-for-work/) |
+| **3 · Freelancing & Marketplaces** | 39–50 | Personal branding, client management, Fiverr, Freelancer.com, Upwork | Fiverr, Freelancer.com, Upwork, Canva, Google Sheets | [📂](notes/03-freelancing/) |
+
+<details>
+<summary><b>📌 Highlights: what you must have and what you must do</b></summary>
+
+<br>
+
+**Keep ready (রাখা লাগবে)**
+- Accounts on the **11 official tools**: ChatGPT, Copilot, DeepSeek, Gemini, Grammarly, QuillBot, Jasper, Canva, Pixlr, InVideo, ElevenLabs ([tools/](tools/))
+- A laptop, earphones, and one Google Doc for your best prompts
+- Fiverr, Upwork and LinkedIn profiles before Day 37
+
+**Be able to do (করতে পারবে)**, from the official learning outcomes
+- Write emails, letters, reports, notices and meeting minutes with AI (Day 3, 7)
+- Use Excel and Google Sheets formulas and data analysis with AI (Day 6, 34)
+- Change writing tone, and fix grammar, spelling and punctuation (Day 11–12)
+- Design posters, banners, flyers and social ads with Canva and Pixlr (Day 9, 22–25)
+- Plan and generate videos with script, storyboard, voiceover and subtitles (Day 26–27)
+- Generate natural voiceovers and podcasts (Day 28–29)
+- Spot AI limitations and hallucinations, and protect data privacy (Day 18–19)
+- Build an automation workflow (Day 36)
+- Write winning gigs, bids and proposals for Fiverr, Freelancer.com and Upwork (Day 41–50)
+
+</details>
