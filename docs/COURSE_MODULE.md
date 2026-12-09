@@ -216,3 +216,216 @@ Official hours: **114**. AI basics, the daily-life assistants, office writing, c
 | 🎯 **Outcome** | Data Privacy, Security ও Confidentiality সম্পর্কিত ঝুঁকি বুঝতে এবং নিরাপদভাবে AI ব্যবহার করতে পারবে। |
 | ✅ **Do this** | Write your personal rules for what you will never paste into an AI tool |
 | 📄 **Notes** | [Bias cases, GDPR, AI Act, data privacy](../notes/01-ai-essentials/day-19-ai-ethics-limitations-2.pdf) |
+
+## Phase 2: Basic AI for Work & Employment (Day 20-38)
+
+Official hours: **114**. The module lists **4 core tools** for this phase: **Canva, Pixlr, InVideo and ElevenLabs**, followed by customer service, data research, automation and HR.
+
+### Day 20 · AI for Marketing & Content Creation
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | AI technologies in business · AI tools for business · Data collection and management · Data analysis techniques |
+| 🕑 **2:00–3:00** | Business intelligence tools · Machine learning for business |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Claude`, `Copilot`, `Perplexity` |
+| 🎯 **Outcome** | AI-এর সাহায্যে Blog, Website Content, Product Description ও SEO Content লিখতে পারবে। |
+| ✅ **Do this** | Write 3 SEO product descriptions for a local product (e.g. Bogura doi) |
+| 📄 **Notes** | [AI in business, data, analysis](../notes/02-ai-for-work/day-20-ai-for-marketing-1.pdf) |
+
+### Day 21 · AI for Marketing & Content Creation
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Data-driven decision making · Identifying AI opportunities · Building AI-ready infrastructure · Customer insights with AI |
+| 🕑 **2:00–3:00** | Automating business processes · AI in marketing and sales |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Claude`, `Perplexity`, `Copilot`, `NotebookLM` |
+| 🎯 **Outcome** | AI ব্যবহার করে Data-Driven Marketing Decision নিতে পারবে। |
+| ✅ **Do this** | Upload sources to NotebookLM and ask it for customer insights |
+| 📄 **Notes** | [Data-driven marketing, customer insights](../notes/02-ai-for-work/day-21-ai-for-marketing-2.pdf) |
+
+### Day 22 · AI for Marketing & Content Creation (Canva)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Canva for marketing · Canva interface, account and templates · Designing social media graphics · Flyers, brochures and print ads |
+| 🕑 **2:00–3:00** | Branding with Canva · Social media posts and flyers |
+| 🧰 **Tools** | `Canva`, `ChatGPT`, `Gemini`, `Claude`, `Perplexity`, `Copilot`, `NotebookLM` |
+| 🎯 **Outcome** | বিভিন্ন AI Tools সমন্বয় করে দ্রুত ও কার্যকর Marketing Workflow তৈরি করতে পারবে। |
+| ✅ **Do this** | Build a brand kit and a flyer in Canva |
+| 📄 **Notes** | [Canva: interface, social graphics, print](../notes/02-ai-for-work/day-22-canva-for-marketing.pdf) |
+
+### Day 23 · AI for Marketing & Content Creation (Canva)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Advanced Canva: animations and videos · Canva for email marketing · Presentations with Canva · Ads: banners, Google Ads, display ads |
+| 🕑 **2:00–3:00** | Designing video content and ads · Final project and marketing strategy |
+| 🧰 **Tools** | `Canva Magic Design`, `Canva Magic Media`, `Canva AI Image Generator`, `Canva AI Video Generator` |
+| 🎯 **Outcome** | AI-এর মাধ্যমে Social Media Post, Banner, Flyer ও Advertisement Design তৈরি করতে পারবে। |
+| ✅ **Do this** | Make an animated banner and a 10-second promo video in Canva |
+| 📄 **Notes** | _No handout uploaded for this day yet. PRs welcome!_ |
+
+### Day 24 · AI for Marketing & Content Creation (Pixlr)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Pixlr for marketing · Pixlr interface, tools and account · Basic editing: crop, resize, adjust · Designing social media graphics |
+| 🕑 **2:00–3:00** | Using text and graphics for ads · Designing social and promotional ads |
+| 🧰 **Tools** | `Pixlr Templates`, `Pixlr Express`, `ChatGPT`, `Canva AI` |
+| 🎯 **Outcome** | AI Image Generator ব্যবহার করে Creative Marketing Visual তৈরি করতে পারবে। |
+| ✅ **Do this** | Edit a product photo and turn it into an ad post |
+| 📄 **Notes** | [Pixlr: setup, editing, text for ads](../notes/02-ai-for-work/day-24-pixlr-for-marketing.pdf) · [Same lesson, high-contrast version](../notes/02-ai-for-work/day-24-pixlr-for-marketing-high-contrast.pdf) · [Step-by-step guide with free tools](../notes/02-ai-for-work/day-24-pixlr-free-user-guide.pdf) |
+
+### Day 25 · AI for Marketing & Content Creation (Pixlr)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Layering, masking and blending · Filters, effects and overlays · Custom illustrations and mockups · Pixlr for email marketing and newsletters |
+| 🕑 **2:00–3:00** | Creating ad designs · Final project presentation |
+| 🧰 **Tools** | `Pixlr AI`, `AI Image Generator`, `Generative Fill`, `Remove Background`, `AI Enhance` |
+| 🎯 **Outcome** | Social Media Ads, Banner, Poster ও Promotional Creative তৈরি করতে পারবে। |
+| ✅ **Do this** | Remove a background, add generative fill and build a mockup |
+| 📄 **Notes** | [From product photo to full campaign](../notes/02-ai-for-work/day-25-pixlr-hands-on.pdf) · [Practical workshop (free user)](../notes/02-ai-for-work/day-25-pixlr-free-user-workshop.pdf) |
+
+### Day 26 · AI for Marketing & Content Creation (InVideo)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Introduction to video marketing and InVideo · Account setup and dashboard · Creating promotional videos · Service explanations with InVideo |
+| 🕑 **2:00–3:00** | Creating social media videos · Text, transitions and music |
+| 🧰 **Tools** | `InVideo AI`, `AI Video Generator`, `AI Text-to-Video`, `AI Script Generator` |
+| 🎯 **Outcome** | AI ব্যবহার করে Video Script, Storyboard ও Scene Planning তৈরি করতে পারবে। |
+| ✅ **Do this** | Write a script and storyboard, then generate a 30-second video |
+| 📄 **Notes** | [InVideo: text-to-video, script, voiceover](../notes/02-ai-for-work/day-26-invideo-ai-video.pdf) |
+
+### Day 27 · AI for Marketing & Content Creation (InVideo)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Advanced features: green screen, custom sizes · AI-powered video personalization · Video ads for Google, YouTube and Facebook · Event and webinar promotion |
+| 🕑 **2:00–3:00** | Video analytics and optimization · Building a full marketing video campaign |
+| 🧰 **Tools** | `AI Voiceover`, `AI Video Templates`, `AI Stock Media`, `AI Subtitle Generator`, `Google Flow` |
+| 🎯 **Outcome** | AI Voiceover ও Auto Subtitle ব্যবহার করে Video Quality উন্নত করতে পারবে। |
+| ✅ **Do this** | Add voiceover and auto subtitles; export 16:9 and 9:16 versions |
+| 📄 **Notes** | [InVideo: ads, personalization, subtitles](../notes/02-ai-for-work/day-27-invideo-advanced.pdf) · [Google Flow: frames, ingredients, video](../notes/02-ai-for-work/day-27-google-flow-video.pdf) |
+
+### Day 28 · AI for Marketing & Content Creation (ElevenLabs)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Introduction to audio marketing and ElevenLabs · Account setup and platform tour · Professional voiceovers · Personalized audio content |
+| 🕑 **2:00–3:00** | Scripting for AI voiceovers · Tone, pacing and style for marketing |
+| 🧰 **Tools** | `ElevenLabs Text-to-Speech`, `ElevenLabs Voice Generator`, `Voice Cloning` |
+| 🎯 **Outcome** | Text থেকে Natural Human-like Voice Generate করতে পারবে। |
+| ✅ **Do this** | Generate a 30-second ad voiceover in two different voices |
+| 📄 **Notes** | [ElevenLabs: TTS, voices, scripting](../notes/02-ai-for-work/day-28-elevenlabs-audio.pdf) |
+
+### Day 29 · AI for Marketing & Content Creation (ElevenLabs)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Multi-voice audio content · Integrating AI voice into marketing · High-quality podcast episodes · Voice-driven campaigns for customer loyalty |
+| 🕑 **2:00–3:00** | AI audio for webinars and events · Complete marketing campaign with ElevenLabs |
+| 🧰 **Tools** | `ElevenLabs`, `Sound Effects`, `ChatGPT`, `InVideo AI`, `Canva AI` |
+| 🎯 **Outcome** | Podcast, YouTube Video ও Online Course-এর জন্য AI Audio Content তৈরি করতে পারবে। |
+| ✅ **Do this** | Produce a 2-speaker podcast intro with background sound |
+| 📄 **Notes** | [Dialogues, podcasts, sound effects](../notes/02-ai-for-work/day-29-elevenlabs-multi-voice.pdf) |
+
+### Day 30 · AI for Customer Service & Sales
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Automating business processes · AI in marketing and sales · Enhancing customer experience with AI · Predictive analytics for business |
+| 🕑 **2:00–3:00** | AI in supply chain management · Financial forecasting with AI |
+| 🧰 **Tools** | `Claude`, `Intercom AI`, `Zendesk AI`, `HubSpot AI` |
+| 🎯 **Outcome** | AI দিয়ে Sales Script, Follow-up Message ও Proposal তৈরি করতে পারবে। |
+| ✅ **Do this** | Write a sales script, a follow-up message and a short proposal |
+| 📄 **Notes** | [Automation, sales support (practice)](../notes/02-ai-for-work/day-30-customer-service-sales-practice.pdf) · [Why, where and how to use AI (theory)](../notes/02-ai-for-work/day-30-customer-service-sales-theory.pdf) |
+
+### Day 31 · AI for Customer Service & Sales
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Risk management and AI · Ethical considerations in business AI · AI tools and technologies · Implementing AI projects |
+| 🕑 **2:00–3:00** | Measuring AI success · Change management for AI adoption |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Microsoft Copilot`, `Claude` |
+| 🎯 **Outcome** | AI Chatbot ব্যবহার করে Customer Query-এর দ্রুত উত্তর দিতে পারবে। |
+| ✅ **Do this** | Prepare 10 customer questions and AI answers for a small shop |
+| 📄 **Notes** | [Risk, implementation, chatbots (Day 31-32)](../notes/02-ai-for-work/day-31-32-customer-service-sales.pdf) |
+
+### Day 32 · AI for Customer Service & Sales
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | AI and innovation in business · Case studies of AI in business · Customer service AI tools · Chatbots for real-time support |
+| 🕑 **2:00–3:00** | Automating customer inquiries · AI in voice customer support |
+| 🧰 **Tools** | `Intercom AI`, `Zendesk AI`, `HubSpot AI`, `Salesforce Einstein`, `Zoho Zia` |
+| 🎯 **Outcome** | AI ব্যবহার করে Sales Automation Workflow তৈরি করতে পারবে। |
+| ✅ **Do this** | Sketch a lead → reply → follow-up automation flow |
+| 📄 **Notes** | [Risk, implementation, chatbots (Day 31-32)](../notes/02-ai-for-work/day-31-32-customer-service-sales.pdf) |
+
+### Day 33 · AI for Customer Service & Sales
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Personalizing customer interactions · Predictive analytics for customer service · Sentiment analysis and feedback processing · AI-driven customer service automation |
+| 🕑 **2:00–3:00** | Integrating AI with CRM systems · Feedback and Q&A session |
+| 🧰 **Tools** | `Tidio AI Chatbot`, `ManyChat AI`, `Botpress AI`, `Zapier AI` |
+| 🎯 **Outcome** | AI দিয়ে FAQ, Knowledge Base ও Support Content তৈরি করতে পারবে। |
+| ✅ **Do this** | Build an FAQ page and test it in a free chatbot builder |
+| 📄 **Notes** | [Personalization, sentiment, CRM](../notes/02-ai-for-work/day-33-customer-service-sales.pdf) |
+
+### Day 34 · AI for Data Analysis & Research
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | Introduction to AI for data analysis · Data preprocessing with AI · Machine learning for data insights · AI for data visualization |
+| 🕑 **2:00–3:00** | NLP for research · Hands-on: applying AI to data research |
+| 🧰 **Tools** | `Copilot`, `Claude`, `Perplexity`, `NotebookLM`, `Microsoft Excel`, `Google Sheets` |
+| 🎯 **Outcome** | Excel/Google Sheets-এর Data Analysis ও Formula Automation করতে পারবে। |
+| ✅ **Do this** | Clean and chart the COVID-19 practice dataset in resources/ |
+| 📄 **Notes** | [Data prep, ML insights, visualization, NLP](../notes/02-ai-for-work/day-34-ai-data-analysis-research.pdf) |
+
+### Day 35 · AI for Data Analysis & Research (ChatGPT)
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | ChatGPT for data research · Analyzing and summarizing research papers · Automating literature reviews · Text generation and hypothesis generation |
+| 🕑 **2:00–3:00** | Integrating ChatGPT into research workflows · Generating summaries and insights |
+| 🧰 **Tools** | `ChatGPT Advanced Data Analysis`, `ChatGPT Web Search`, `Data Visualization`, `Prompt Engineering` |
+| 🎯 **Outcome** | AI Prompt ব্যবহার করে নির্ভুল Data Analysis Result তৈরি করতে পারবে। |
+| ✅ **Do this** | Write a mini research outline using the research paper structure |
+| 📄 **Notes** | [Papers, literature review, hypotheses](../notes/02-ai-for-work/day-35-chatgpt-data-research.pdf) |
+
+### Day 36 · Productivity & Workflow Automation
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | AI for productivity · AI tools that automate repetitive tasks · Adding AI to daily workflows · AI in time management |
+| 🕑 **2:00–3:00** | AI in collaborative work · Practical: scheduling, email filtering and reminders |
+| 🧰 **Tools** | `Zapier`, `Make (Integromat)`, `Microsoft Power Automate`, `n8n` |
+| 🎯 **Outcome** | AI Automation Workflow তৈরি করে সময় ও শ্রম কমাতে পারবে। |
+| ✅ **Do this** | Automate one real task (e.g. form → sheet → email) with a free plan |
+| 📄 **Notes** | [Repetitive tasks, scheduling, reminders](../notes/02-ai-for-work/day-36-workflow-automation.pdf) |
+
+### Day 37 · AI for HR & Recruitment
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | AI in HR and recruitment · Candidate sourcing and screening · Candidate matching and selection · AI for interviewing and assessments |
+| 🕑 **2:00–3:00** | Employee engagement and retention · Hands-on: automating recruitment |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Microsoft Copilot`, `LinkedIn Recruiter`, `LinkedIn Learning`, `Workable` |
+| 🎯 **Outcome** | Candidate Matching ও Shortlisting-এর জন্য AI Tools ব্যবহার করতে পারবে। |
+| ✅ **Do this** | Write a job post and screen 3 sample CVs against it |
+| 📄 **Notes** | [Sourcing, screening, interviews](../notes/02-ai-for-work/day-37-ai-for-hr-recruitment.pdf) |
+
+### Day 38 · AI for HR & Recruitment
+
+| | |
+|---|---|
+| 🕘 **9:00–1:00** | AI for performance management · AI-powered learning and development · Predictive HR analytics · Automating HR processes |
+| 🕑 **2:00–3:00** | AI for diversity and inclusion |
+| 🧰 **Tools** | `ChatGPT`, `Gemini`, `Copilot`, `LinkedIn Recruiter`, `LinkedIn Learning`, `Workable` |
+| 🎯 **Outcome** | Employee Onboarding Documents ও HR Communication তৈরি করতে পারবে। |
+| ✅ **Do this** | Prepare an onboarding checklist; sit the practical test |
+| 📄 **Notes** | [Performance, learning, HR analytics](../notes/02-ai-for-work/day-38-ai-for-hr-performance.pdf) |
